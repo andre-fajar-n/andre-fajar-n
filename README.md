@@ -241,20 +241,20 @@ Here are some ideas to get you started:
 
 ```text
 🌞 Morning                1969 commits        ██████░░░░░░░░░░░░░░░░░░░   24.95 % 
-🌆 Daytime                2883 commits        █████████░░░░░░░░░░░░░░░░   36.54 % 
-🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.27 % 
-🌙 Night                  414 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.25 % 
+🌆 Daytime                2883 commits        █████████░░░░░░░░░░░░░░░░   36.53 % 
+🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.26 % 
+🌙 Night                  415 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
 Tuesday                  1255 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.90 % 
-Wednesday                764 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
+Wednesday                765 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.69 % 
 Thursday                 1410 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
-Friday                   964 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.22 % 
+Friday                   964 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
 Saturday                 892 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
-Sunday                   1383 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
+Sunday                   1383 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
 ```
 
 
@@ -264,32 +264,32 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     12 hrs 18 mins      ████████████░░░░░░░░░░░░░   49.50 % 
-CSV                      6 hrs 48 mins       ███████░░░░░░░░░░░░░░░░░░   27.41 % 
-Markdown                 4 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.27 % 
-Other                    25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
-TypeScript               21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Ruby                     12 hrs 18 mins      █████████████░░░░░░░░░░░░   52.77 % 
+CSV                      5 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
+Markdown                 4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
+Other                    25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
+TypeScript               21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 53 mins      ██████████████░░░░░░░░░░░   55.93 % 
-Antigravity IDE          7 hrs 28 mins       ████████░░░░░░░░░░░░░░░░░   30.10 % 
-Cursor                   3 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.96 % 
+VS Code                  13 hrs 53 mins      ███████████████░░░░░░░░░░   59.62 % 
+Antigravity IDE          5 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   25.48 % 
+Cursor                   3 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-runchise                 16 hrs 56 mins      █████████████████░░░░░░░░   68.19 % 
-cashari-flow-hub         7 hrs 54 mins       ████████░░░░░░░░░░░░░░░░░   31.81 % 
+runchise                 16 hrs 56 mins      ██████████████████░░░░░░░   72.69 % 
+cashari-flow-hub         6 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.31 % 
 
 💻 Operating System: 
-Mac                      24 hrs 51 mins      █████████████████████████   100.00 % 
+Mac                      23 hrs 18 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 57 mins (28.02%)
+⏱ AI Coding Time: 6 hrs 57 mins (29.87%)
 
-✍️ 0 lines written by AI, 950 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 932 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -321,7 +321,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:46:43 UTC
+ Last Updated on 29/11/2026 00:04:38 UTC
 <!--END_SECTION:waka-->
 
 </details>
