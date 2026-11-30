@@ -264,38 +264,38 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     12 hrs 18 mins      █████████████░░░░░░░░░░░░   52.77 % 
-CSV                      5 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   22.87 % 
-Markdown                 4 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
-Other                    25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-TypeScript               21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Ruby                     12 hrs 18 mins      ██████████████░░░░░░░░░░░   54.66 % 
+CSV                      4 hrs 41 mins       █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Markdown                 4 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
+Other                    21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
+TypeScript               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.29 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 53 mins      ███████████████░░░░░░░░░░   59.62 % 
-Antigravity IDE          5 hrs 56 mins       ██████░░░░░░░░░░░░░░░░░░░   25.48 % 
-Cursor                   3 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+VS Code                  13 hrs 53 mins      ███████████████░░░░░░░░░░   61.76 % 
+Antigravity IDE          5 hrs 34 mins       ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
+Cursor                   3 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-runchise                 16 hrs 56 mins      ██████████████████░░░░░░░   72.69 % 
-cashari-flow-hub         6 hrs 22 mins       ███████░░░░░░░░░░░░░░░░░░   27.31 % 
+runchise                 16 hrs 56 mins      ███████████████████░░░░░░   75.29 % 
+cashari-flow-hub         5 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   24.71 % 
 
 💻 Operating System: 
-Mac                      23 hrs 18 mins      █████████████████████████   100.00 % 
+Mac                      22 hrs 30 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 57 mins (29.87%)
+⏱ AI Coding Time: 6 hrs 28 mins (28.78%)
 
-✍️ 0 lines written by AI, 932 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 925 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 5 AI Prompts
+🧠 31 AI Sessions, 5 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -321,7 +321,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 00:04:38 UTC
+ Last Updated on 30/11/2026 00:50:22 UTC
 <!--END_SECTION:waka-->
 
 </details>
