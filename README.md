@@ -217,7 +217,7 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C788%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C794%20hrs%2039%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
@@ -229,7 +229,7 @@ Here are some ideas to get you started:
 
 > 📦 13.9 MB Used in GitHub's Storage 
  > 
-> 🏆 514 Contributions in the Year 2026
+> 🏆 515 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -240,21 +240,21 @@ Here are some ideas to get you started:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1970 commits        ██████░░░░░░░░░░░░░░░░░░░   24.95 % 
-🌆 Daytime                2883 commits        █████████░░░░░░░░░░░░░░░░   36.51 % 
-🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.24 % 
-🌙 Night                  418 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+🌞 Morning                1970 commits        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+🌆 Daytime                2884 commits        █████████░░░░░░░░░░░░░░░░   36.45 % 
+🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.17 % 
+🌙 Night                  434 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
-Tuesday                  1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.91 % 
-Wednesday                768 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-Thursday                 1410 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.86 % 
-Friday                   964 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
-Saturday                 892 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
-Sunday                   1383 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
+Monday                   1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
+Tuesday                  1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
+Wednesday                784 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
+Thursday                 1411 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Friday                   964 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Saturday                 892 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+Sunday                   1383 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.48 % 
 ```
 
 
@@ -264,42 +264,42 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     9 hrs 55 mins       ████████████████░░░░░░░░░   62.77 % 
-Markdown                 2 hrs 55 mins       █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
-CSV                      2 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
-Other                    21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.31 % 
-JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.13 % 
+Ruby                     8 hrs 57 mins       ███████████████████░░░░░░   76.93 % 
+Markdown                 1 hr 20 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+CSV                      40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
+Other                    16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+JSON                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 10 mins      ██████████████████░░░░░░░   70.73 % 
-Antigravity IDE          2 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-Cursor                   2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.94 % 
+VS Code                  9 hrs 25 mins       ████████████████████░░░░░   80.91 % 
+Cursor                   1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Antigravity IDE          50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-runchise                 13 hrs 15 mins      █████████████████████░░░░   83.83 % 
-cashari-flow-hub         2 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
+runchise                 10 hrs 38 mins      ███████████████████████░░   91.38 % 
+cashari-flow-hub         1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
 
 💻 Operating System: 
-Mac                      15 hrs 48 mins      █████████████████████████   100.00 % 
+Mac                      11 hrs 38 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 12 mins (32.89%)
+⏱ AI Coding Time: 2 hrs 58 mins (25.57%)
 
-✍️ 0 lines written by AI, 665 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 592 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 1 AI Prompts
+🧠 16 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 48,418 characters per prompt
+📝 Concise Prompter — average 0 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
@@ -321,7 +321,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:27:07 UTC
+ Last Updated on 03/12/2026 20:06:01 UTC
 <!--END_SECTION:waka-->
 
 </details>
