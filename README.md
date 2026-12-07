@@ -264,22 +264,22 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     10 hrs 8 mins       ███████████████████░░░░░░   76.92 % 
-Markdown                 1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+Ruby                     10 hrs 8 mins       ███████████████████░░░░░░   76.90 % 
+Markdown                 1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
 Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
 CSV                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 SQL                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 47 mins      ████████████████████░░░░░   81.77 % 
-Antigravity IDE          1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+VS Code                  10 hrs 47 mins      ████████████████████░░░░░   81.75 % 
+Antigravity IDE          1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
 Cursor                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-runchise                 11 hrs 16 mins      █████████████████████░░░░   85.48 % 
+runchise                 11 hrs 16 mins      █████████████████████░░░░   85.46 % 
 grand-pirates            1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-cashari-flow-hub         26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
+cashari-flow-hub         26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
 
 💻 Operating System: 
 Mac                      13 hrs 11 mins      █████████████████████████   100.00 % 
@@ -290,7 +290,7 @@ Mac                      13 hrs 11 mins      ███████████�
 ```text
 ⏱ AI Coding Time: 1 hr 39 mins (12.62%)
 
-✍️ 0 lines written by AI, 835 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 836 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -322,7 +322,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:39:36 UTC
+ Last Updated on 07/12/2026 00:43:34 UTC
 <!--END_SECTION:waka-->
 
 </details>
