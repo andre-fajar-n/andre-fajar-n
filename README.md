@@ -217,11 +217,11 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C797%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C800%20hrs%2038%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.60%20million%20lines%20of%20code-blue?style=flat)
 
@@ -241,16 +241,16 @@ Here are some ideas to get you started:
 
 ```text
 🌞 Morning                1970 commits        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
-🌆 Daytime                2886 commits        █████████░░░░░░░░░░░░░░░░   36.48 % 
-🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.18 % 
-🌙 Night                  431 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
+🌆 Daytime                2886 commits        █████████░░░░░░░░░░░░░░░░   36.47 % 
+🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.17 % 
+🌙 Night                  432 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.46 % 
 Tuesday                  1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.87 % 
-Wednesday                781 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.87 % 
+Wednesday                782 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
 Thursday                 1411 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
 Friday                   966 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
 Saturday                 892 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
@@ -264,39 +264,39 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     10 hrs 8 mins       ███████████████████░░░░░░   76.90 % 
-Markdown                 1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
-Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
-CSV                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
-SQL                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Ruby                     12 hrs 17 mins      ████████████████████░░░░░   80.72 % 
+Markdown                 1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
+CSV                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+SQL                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 🔥 Editors: 
-VS Code                  10 hrs 47 mins      ████████████████████░░░░░   81.75 % 
-Antigravity IDE          1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.62 % 
-Cursor                   36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+VS Code                  12 hrs 50 mins      █████████████████████░░░░   84.34 % 
+Antigravity IDE          1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
+Cursor                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
 Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-runchise                 11 hrs 16 mins      █████████████████████░░░░   85.46 % 
-grand-pirates            1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-cashari-flow-hub         26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+runchise                 13 hrs 18 mins      ██████████████████████░░░   87.40 % 
+grand-pirates            1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
+cashari-flow-hub         26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
 
 💻 Operating System: 
-Mac                      13 hrs 11 mins      █████████████████████████   100.00 % 
+Mac                      15 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 39 mins (12.62%)
+⏱ AI Coding Time: 1 hr 20 mins (8.82%)
 
-✍️ 0 lines written by AI, 836 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 830 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 0 AI Prompts
+🧠 7 AI Sessions, 0 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -322,7 +322,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:43:34 UTC
+ Last Updated on 08/12/2026 06:23:53 UTC
 <!--END_SECTION:waka-->
 
 </details>
