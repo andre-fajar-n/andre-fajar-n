@@ -217,7 +217,7 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C800%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C803%20hrs%207%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
@@ -229,7 +229,7 @@ Here are some ideas to get you started:
 
 > 📦 13.9 MB Used in GitHub's Storage 
  > 
-> 🏆 517 Contributions in the Year 2026
+> 🏆 518 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -240,10 +240,10 @@ Here are some ideas to get you started:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1970 commits        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+🌞 Morning                1971 commits        ██████░░░░░░░░░░░░░░░░░░░   24.91 % 
 🌆 Daytime                2886 commits        █████████░░░░░░░░░░░░░░░░   36.47 % 
 🌃 Evening                2625 commits        ████████░░░░░░░░░░░░░░░░░   33.17 % 
-🌙 Night                  432 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
+🌙 Night                  431 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
@@ -264,45 +264,29 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     12 hrs 17 mins      ████████████████████░░░░░   80.72 % 
-Markdown                 1 hr 4 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-CSV                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-SQL                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
+Ruby                     12 hrs 23 mins      ██████████████████████░░░   86.07 % 
+Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
+Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
+CSV                      22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+SQL                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 50 mins      █████████████████████░░░░   84.34 % 
-Antigravity IDE          1 hr 47 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.80 % 
-Cursor                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.85 % 
-Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+VS Code                  12 hrs 49 mins      ██████████████████████░░░   89.16 % 
+Antigravity IDE          1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
 
 🐱‍💻 Projects: 
-runchise                 13 hrs 18 mins      ██████████████████████░░░   87.40 % 
-grand-pirates            1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.65 % 
-cashari-flow-hub         26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+runchise                 12 hrs 49 mins      ██████████████████████░░░   89.16 % 
+grand-pirates            1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+cashari-flow-hub         5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 
 💻 Operating System: 
-Mac                      15 hrs 13 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 23 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 20 mins (8.82%)
-
-✍️ 0 lines written by AI, 830 lines written by hand (0.0% AI-written)
-
-🔤 0 Input Tokens, 0 Output Tokens
-
-💵 $0.00 Estimated AI Cost This Week
-
-🧠 7 AI Sessions, 0 AI Prompts
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 0 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Go** 
@@ -322,7 +306,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 06:23:53 UTC
+ Last Updated on 09/12/2026 04:05:30 UTC
 <!--END_SECTION:waka-->
 
 </details>
