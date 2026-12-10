@@ -217,11 +217,11 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C803%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C804%20hrs%2037%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.60%20million%20lines%20of%20code-blue?style=flat)
 
@@ -264,23 +264,23 @@ Sunday                   1383 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     12 hrs 23 mins      ██████████████████████░░░   86.07 % 
-Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
-Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.14 % 
+Ruby                     11 hrs 55 mins      █████████████████████░░░░   83.13 % 
+Python                   1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
 CSV                      22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
-SQL                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+Bash                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 49 mins      ██████████████████████░░░   89.16 % 
-Antigravity IDE          1 hr 33 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+VS Code                  12 hrs 36 mins      ██████████████████████░░░   87.90 % 
+Antigravity IDE          1 hr 44 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
 
 🐱‍💻 Projects: 
-runchise                 12 hrs 49 mins      ██████████████████████░░░   89.16 % 
-grand-pirates            1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-cashari-flow-hub         5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+runchise                 12 hrs 36 mins      ██████████████████████░░░   87.90 % 
+grand-pirates            1 hr 28 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+cashari-flow-hub         16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.86 % 
 
 💻 Operating System: 
-Mac                      14 hrs 23 mins      █████████████████████████   100.00 % 
+Mac                      14 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -306,7 +306,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 04:05:30 UTC
+ Last Updated on 10/12/2026 08:00:47 UTC
 <!--END_SECTION:waka-->
 
 </details>
