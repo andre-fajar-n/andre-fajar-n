@@ -217,7 +217,7 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C815%20hrs%2016%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C816%20hrs%2032%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
@@ -264,23 +264,23 @@ Sunday                   1385 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     8 hrs 42 mins       ████████████████████░░░░░   80.28 % 
-Python                   1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
-Bash                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
-Markdown                 13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
-Other                    11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
+Ruby                     8 hrs 30 mins       ████████████████████░░░░░   80.35 % 
+Python                   1 hr 18 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Bash                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.91 % 
+Markdown                 13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
+Other                    11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 54 mins       ███████████████████████░░   91.30 % 
-Antigravity IDE          56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
+VS Code                  9 hrs 38 mins       ███████████████████████░░   91.08 % 
+Antigravity IDE          56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
 
 🐱‍💻 Projects: 
-runchise                 9 hrs 2 mins        █████████████████████░░░░   83.34 % 
-grand-pirates            1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-lifeforge                16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
+runchise                 8 hrs 46 mins       █████████████████████░░░░   82.92 % 
+grand-pirates            1 hr 31 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+lifeforge                16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 💻 Operating System: 
-Mac                      10 hrs 50 mins      █████████████████████████   100.00 % 
+Mac                      10 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -306,7 +306,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:44:20 UTC
+ Last Updated on 17/12/2026 22:35:31 UTC
 <!--END_SECTION:waka-->
 
 </details>
