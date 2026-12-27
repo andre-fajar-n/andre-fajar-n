@@ -221,7 +221,7 @@ Here are some ideas to get you started:
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-8-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.60%20million%20lines%20of%20code-blue?style=flat)
 
@@ -264,22 +264,18 @@ Sunday                   1387 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     7 hrs 38 mins       █████████████████████████   98.89 % 
-Markdown                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Ruby                     7 hrs 38 mins       █████████████████████████   99.75 % 
 Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 ERB                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 39 mins       █████████████████████████   99.14 % 
-Antigravity IDE          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+VS Code                  7 hrs 39 mins       █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-runchise                 7 hrs 39 mins       █████████████████████████   99.14 % 
-grand-pirates            3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+runchise                 7 hrs 39 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      7 hrs 43 mins       █████████████████████████   100.00 % 
+Mac                      7 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -305,7 +301,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:28:02 UTC
+ Last Updated on 27/12/2026 22:45:49 UTC
 <!--END_SECTION:waka-->
 
 </details>
