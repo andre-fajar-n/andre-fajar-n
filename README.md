@@ -217,7 +217,7 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C828%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C831%20hrs%2015%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-313%20hrs%2020%20mins-blue?style=flat)
 
@@ -241,17 +241,17 @@ Here are some ideas to get you started:
 
 ```text
 🌞 Morning                1973 commits        ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
-🌆 Daytime                2886 commits        █████████░░░░░░░░░░░░░░░░   36.40 % 
+🌆 Daytime                2886 commits        █████████░░░░░░░░░░░░░░░░   36.39 % 
 🌃 Evening                2627 commits        ████████░░░░░░░░░░░░░░░░░   33.13 % 
-🌙 Night                  443 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
+🌙 Night                  444 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.60 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.42 % 
 Tuesday                  1256 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
-Wednesday                794 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-Thursday                 1411 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.80 % 
+Wednesday                795 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
+Thursday                 1411 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.79 % 
 Friday                   966 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
 Saturday                 892 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.25 % 
 Sunday                   1387 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.49 % 
@@ -264,20 +264,20 @@ Sunday                   1387 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     5 hrs 54 mins       ████████████████████████░   97.39 % 
+Ruby                     5 hrs 52 mins       ████████████████████████░   96.58 % 
+Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
 Other                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-Markdown                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
+ERB                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
-ERB                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 3 mins        █████████████████████████   100.00 % 
+VS Code                  6 hrs 5 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-runchise                 6 hrs 3 mins        █████████████████████████   100.00 % 
+runchise                 6 hrs 5 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      6 hrs 3 mins        █████████████████████████   100.00 % 
+Mac                      6 hrs 5 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -303,7 +303,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 00:04:51 UTC
+ Last Updated on 31/12/2026 00:05:02 UTC
 <!--END_SECTION:waka-->
 
 </details>
