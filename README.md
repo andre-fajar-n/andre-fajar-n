@@ -217,11 +217,11 @@ Here are some ideas to get you started:
   </br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-5%2C834%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-5%2C836%20hrs%2048%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-315%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-317%20hrs%2039%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.60%20million%20lines%20of%20code-blue?style=flat)
 
@@ -229,7 +229,7 @@ Here are some ideas to get you started:
 
 > 📦 13.9 MB Used in GitHub's Storage 
  > 
-> 🏆 523 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -264,46 +264,46 @@ Sunday                   1387 commits        ████░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Ruby                     4 hrs 58 mins       █████████████████░░░░░░░░   69.67 % 
-SQL                      49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
-Markdown                 29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
-Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-TypeScript               13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+Ruby                     4 hrs 58 mins       █████████████░░░░░░░░░░░░   51.04 % 
+TypeScript               1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+Markdown                 1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
+SQL                      56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+Text                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 21 mins       ███████████████████░░░░░░   75.09 % 
-Claude Code              1 hr 41 mins        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
-Antigravity IDE          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.28 % 
+VS Code                  5 hrs 21 mins       ██████████████░░░░░░░░░░░   55.01 % 
+Claude Code              4 hrs 2 mins        ██████████░░░░░░░░░░░░░░░   41.47 % 
+Antigravity IDE          20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
 
 🐱‍💻 Projects: 
-runchise                 5 hrs 21 mins       ███████████████████░░░░░░   75.09 % 
-cashari-flow-hub         1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   24.91 % 
+runchise                 5 hrs 21 mins       ██████████████░░░░░░░░░░░   55.01 % 
+cashari-flow-hub         4 hrs 23 mins       ███████████░░░░░░░░░░░░░░   44.99 % 
 
 💻 Operating System: 
-Mac                      7 hrs 8 mins        █████████████████████████   100.00 % 
+Mac                      9 hrs 44 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 43 mins (24.26%)
+⏱ AI Coding Time: 4 hrs 18 mins (44.28%)
 
-✍️ 1,036 lines written by AI, 2,634 lines written by hand (28.23% AI-written)
+✍️ 7,096 lines written by AI, 2,636 lines written by hand (72.91% AI-written)
 
-🔤 1,382,356 Input Tokens, 224,072 Output Tokens
+🔤 3,765,259 Input Tokens, 689,548 Output Tokens
 
-💵 $15.22 Estimated AI Cost This Week
+💵 $57.29 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 20 AI Prompts
+🧠 7 AI Sessions, 33 AI Prompts
 
-Opus                     922 lines           ██████████████████████░░░   89.00 % 
-Sonnet                   114 lines           ███░░░░░░░░░░░░░░░░░░░░░░   11.00 % 
+Opus                     8,379 lines         █████████████████████████   98.66 % 
+Sonnet                   114 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.23% of written lines came from AI
-📚 Verbose Prompter — average 10,080 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🔍 Hands-On Reviewer — 73.77% of changed lines were hand-edited
+🤖 AI-Driven — 72.91% of written lines came from AI
+📚 Verbose Prompter — average 6,693 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 25.57% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Go** 
@@ -323,7 +323,7 @@ Ruby                     2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/andre-fajar-n/andre-fajar-n/master/assets/bar_graph.png)
 
 
- Last Updated on 01/01/2027 00:03:04 UTC
+ Last Updated on 02/01/2027 00:10:55 UTC
 <!--END_SECTION:waka-->
 
 </details>
